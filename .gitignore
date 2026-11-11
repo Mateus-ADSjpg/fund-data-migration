@@ -1,0 +1,22 @@
+# Dados (baixados da CVM, nunca sobem para o GitHub)
+data/raw/*
+data/landing/*
+!data/**/.gitkeep
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+.claude/
