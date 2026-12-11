@@ -21,3 +21,6 @@ Registro das escolhas importantes: o que decidi, por quê, e o que descartei.
 | 11/12/2026 | Usar mediana, e não média, para resumir rentabilidade | Um único fundo com cota errada "rendeu" 1.801.072% em outubro e levou a média do mês para 67%. A mediana não é afetada por esses extremos |
 | 11/12/2026 | Criar teste de qualidade para rentabilidade acima de 100% no mês (alerta, não bloqueio) | Apareceram cotas claramente erradas na fonte, como 0,0000088 e saltos de 1,00 para 1.416 |
 | 11/12/2026 | Mediana negativa em outubro/2026 é real, não erro de dado | Fundos zerados continuaram no nível normal (45) e o arquivo estava completo. O Ibovespa caiu 9,88% no mês e os juros futuros subiram com as eleições |
+| 11/12/2026 | Padronizar CNPJ com REPLACE antes do cruzamento com o cadastro | Sem o tratamento, 0 fundos casaram entre o informe e o cadastro. Com ele, só 0,02% do patrimônio ficou sem gestor |
+| 11/12/2026 | Deduplicar o cadastro antes do join (registro com situação mais recente) e priorizar o caminho pela classe | Evita multiplicar linhas: a soma do patrimônio por gestor bateu com a da rotina 02 em todos os meses (diferença 0,00) |
+| 11/12/2026 | Investigar dupla contagem de FICs na camada gold | O patrimônio somado deu cerca de R$ 14 trilhões. Fundos que investem em outros fundos podem estar sendo contados duas vezes |
