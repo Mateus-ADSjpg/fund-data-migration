@@ -26,3 +26,7 @@ Registro das escolhas importantes: o que decidi, por quê, e o que descartei.
 | 11/12/2026 | Investigar dupla contagem de FICs na camada gold | O patrimônio somado deu cerca de R$ 14 trilhões. Fundos que investem em outros fundos podem estar sendo contados duas vezes |
 | 11/12/2026 | Centralizar o de-para de CNPJ e cadastro numa tabela da silver | A mesma lógica aparece copiada nas rotinas 04 e 05. Na migração ela fica num lugar só |
 | 11/12/2026 | Manter RANK (e não ROW_NUMBER) na migração do ranking | Mudar a função altera o resultado em caso de empate, e a reconciliação não bateria |
+| 11/12/2026 | Extrair o legado para CSV compactado (.csv.gz), um arquivo por mês no informe diário | Simula a exportação de um sistema antigo e prepara a carga incremental: no futuro chega só o arquivo do mês novo |
+| 11/12/2026 | Padronizar todos os arquivos extraídos em UTF-8 | Na origem o cadastro vinha em Latin-1. Assim o Databricks lê tudo do mesmo jeito |
+| 11/12/2026 | Gerar manifesto com linhas e hash SHA-256 de cada arquivo | Permite que a bronze confira se recebeu exatamente o que foi enviado |
+| 11/12/2026 | Exportar também os relatórios do legado | Eles são o gabarito da reconciliação no Databricks |
