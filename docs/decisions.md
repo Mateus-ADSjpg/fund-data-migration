@@ -24,3 +24,5 @@ Registro das escolhas importantes: o que decidi, por quê, e o que descartei.
 | 11/12/2026 | Padronizar CNPJ com REPLACE antes do cruzamento com o cadastro | Sem o tratamento, 0 fundos casaram entre o informe e o cadastro. Com ele, só 0,02% do patrimônio ficou sem gestor |
 | 11/12/2026 | Deduplicar o cadastro antes do join (registro com situação mais recente) e priorizar o caminho pela classe | Evita multiplicar linhas: a soma do patrimônio por gestor bateu com a da rotina 02 em todos os meses (diferença 0,00) |
 | 11/12/2026 | Investigar dupla contagem de FICs na camada gold | O patrimônio somado deu cerca de R$ 14 trilhões. Fundos que investem em outros fundos podem estar sendo contados duas vezes |
+| 11/12/2026 | Centralizar o de-para de CNPJ e cadastro numa tabela da silver | A mesma lógica aparece copiada nas rotinas 04 e 05. Na migração ela fica num lugar só |
+| 11/12/2026 | Manter RANK (e não ROW_NUMBER) na migração do ranking | Mudar a função altera o resultado em caso de empate, e a reconciliação não bateria |
