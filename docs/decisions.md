@@ -13,3 +13,5 @@ Registro das escolhas importantes: o que decidi, por quê, e o que descartei.
 | 11/12/2026 | Ler o informe em UTF-8 e o cadastro em Latin-1 | Os arquivos da CVM vêm com encodings diferentes. Ler errado quebra os acentos |
 | 11/12/2026 | Guardar valores em NUMERIC, e não em FLOAT | A cota tem até 12 casas decimais, e FLOAT acumula erro de arredondamento em somas |
 | 11/12/2026 | Tratar a mudança de nome das colunas na fonte | A CVM renomeou CNPJ_FUNDO para CNPJ_FUNDO_CLASSE e TP_FUNDO para TP_FUNDO_CLASSE em 2026. O pipeline precisa aguentar esse tipo de mudança |
+| 11/12/2026 | Carregar o legado com COPY do PostgreSQL, desligando as aspas (QUOTE E'\b') | O COPY é muito mais rápido que inserir linha a linha, e os CSVs da CVM não usam aspas. Um nome de fundo com " no meio quebraria a carga |
+| 11/12/2026 | Não criar chave primária nas tabelas do legado | O cadastro tem IDs duplicados e muitos sistemas antigos não têm PK. A unicidade vai ser garantida na camada silver |
