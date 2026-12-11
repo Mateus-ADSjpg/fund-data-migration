@@ -1,0 +1,213 @@
+======================================================================
+inf_diario_fi_202610.zip  |  encoding: utf-8
+Linhas: 539,021  |  Colunas: 10
+
+% de valores vazios por coluna:
+TP_FUNDO_CLASSE       0.0
+CNPJ_FUNDO_CLASSE     0.0
+ID_SUBCLASSE         96.0
+DT_COMPTC             0.0
+VL_TOTAL              0.0
+VL_QUOTA              0.0
+VL_PATRIM_LIQ         0.0
+CAPTC_DIA             0.0
+RESG_DIA              0.0
+NR_COTST              0.0
+
+Valores distintos em CNPJ_FUNDO_CLASSE: 25,544
+
+Valores distintos em ID_SUBCLASSE: 1,092
+DT_COMPTC: de 2026-10-01 até 2026-10-30
+
+Exemplo de 3 linhas:
+                                    0                   1                   2
+TP_FUNDO_CLASSE         CLASSES - FIF       CLASSES - FIF       CLASSES - FIF
+CNPJ_FUNDO_CLASSE  00.017.024/0001-53  00.017.024/0001-53  00.017.024/0001-53
+ID_SUBCLASSE                      NaN                 NaN                 NaN
+DT_COMPTC                  2026-10-01          2026-10-02          2026-10-05
+VL_TOTAL                   1119426.37          1120004.10          1120583.92
+VL_QUOTA              44.990762600000     45.009590600000     45.028797500000
+VL_PATRIM_LIQ              1221524.87          1222036.06          1222557.54
+CAPTC_DIA                        0.00                0.00                0.00
+RESG_DIA                      2902.97                0.00                0.00
+NR_COTST                            1                   1                   1
+
+======================================================================
+registro_fundo.csv  |  encoding: latin1
+Linhas: 91,481  |  Colunas: 21
+
+% de valores vazios por coluna:
+ID_Registro_Fundo                0.0
+CNPJ_Fundo                       0.0
+Codigo_CVM                       0.0
+Data_Registro                    0.0
+Data_Constituicao                0.8
+Tipo_Fundo                       0.0
+Denominacao_Social               0.0
+Data_Cancelamento               41.5
+Situacao                         0.0
+Data_Inicio_Situacao             0.0
+Data_Adaptacao_RCVM175          50.3
+Data_Inicio_Exercicio_Social    20.4
+Data_Fim_Exercicio_Social       20.4
+Patrimonio_Liquido              25.2
+Data_Patrimonio_Liquido         25.2
+Diretor                         30.2
+CNPJ_Administrador              28.4
+Administrador                   28.4
+Tipo_Pessoa_Gestor              28.9
+CPF_CNPJ_Gestor                 28.9
+Gestor                          28.9
+
+Valores distintos em ID_Registro_Fundo: 90,333
+
+Valores distintos em CNPJ_Fundo: 82,539
+
+Valores distintos em CNPJ_Administrador: 259
+
+Exemplo de 3 linhas:
+                                                 0               1                           2
+ID_Registro_Fundo                                1               2                           3
+CNPJ_Fundo                          00016999000167  00057338000180              00076377000124
+Codigo_CVM                                    3425            3123                        3433
+Data_Registro                           1994-06-06      1994-05-16                  1994-06-03
+Data_Constituicao                       1994-06-06      1994-05-16                  1994-06-03
+Tipo_Fundo                                    FMIA            FMIA                        FMIA
+Denominacao_Social            OPERINVEST III  FMIA     DIBENS FMIA  BANEB FIQFITVM BANEB AÇÕES
+Data_Cancelamento                       1995-03-31      1998-09-18                  2000-05-04
+Situacao                                 Cancelado       Cancelado                   Cancelado
+Data_Inicio_Situacao                    1995-03-31      1998-09-18                  2000-05-04
+Data_Adaptacao_RCVM175                         NaN             NaN                         NaN
+Data_Inicio_Exercicio_Social                   NaN             NaN                         NaN
+Data_Fim_Exercicio_Social                      NaN             NaN                         NaN
+Patrimonio_Liquido                            0.00            0.00                        0.00
+Data_Patrimonio_Liquido                 1994-12-31      1998-07-31                  2000-03-31
+Diretor                                        NaN             NaN                         NaN
+CNPJ_Administrador                             NaN             NaN                         NaN
+Administrador                                  NaN             NaN                         NaN
+Tipo_Pessoa_Gestor                             NaN             NaN                         NaN
+CPF_CNPJ_Gestor                                NaN             NaN                         NaN
+Gestor                                         NaN             NaN                         NaN
+
+======================================================================
+registro_classe.csv  |  encoding: latin1
+Linhas: 37,173  |  Colunas: 30
+
+% de valores vazios por coluna:
+ID_Registro_Fundo                            0.0
+ID_Registro_Classe                           0.0
+CNPJ_Classe                                  0.0
+Codigo_CVM                                   0.0
+Data_Registro                                0.0
+Data_Constituicao                            0.0
+Data_Inicio                                  0.0
+Tipo_Classe                                  0.0
+Denominacao_Social                           0.0
+Situacao                                     0.0
+Data_Inicio_Situacao                         0.0
+Classificacao                               28.0
+Indicador_Desempenho                        30.7
+Classe_Cotas                                28.1
+Classificacao_Anbima                        28.2
+Tributacao_Longo_Prazo                      87.9
+Entidade_Investimento                       73.2
+Permitido_Aplicacao_CemPorCento_Exterior    28.0
+Classe_ESG                                   1.0
+Forma_Condominio                            10.7
+Exclusivo                                   22.3
+Publico_Alvo                                29.6
+Patrimonio_Liquido                           8.0
+Data_Patrimonio_Liquido                      8.0
+CNPJ_Auditor                                 1.1
+Auditor                                      1.1
+CNPJ_Custodiante                             1.0
+Custodiante                                  1.0
+CNPJ_Controlador                            27.7
+Controlador                                 27.7
+
+Valores distintos em ID_Registro_Fundo: 37,094
+
+Valores distintos em ID_Registro_Classe: 37,169
+
+Valores distintos em CNPJ_Classe: 37,161
+
+Valores distintos em CNPJ_Auditor: 77
+
+Valores distintos em CNPJ_Custodiante: 73
+
+Valores distintos em CNPJ_Controlador: 62
+
+Exemplo de 3 linhas:
+                                                                                                                           0                                                    1                                                                                           2
+ID_Registro_Fundo                                                                                                        349                                                  351                                                                                         352
+ID_Registro_Classe                                                                                                     34875                                                34876                                                                                       34877
+CNPJ_Classe                                                                                                   00332266000131                                       00613094000174                                                                              00762723000128
+Codigo_CVM                                                                                                              8907                                                 6645                                                                                        8915
+Data_Registro                                                                                                     2025-06-27                                           2025-06-06                                                                                  2025-06-05
+Data_Constituicao                                                                                                 2025-06-27                                           2025-06-06                                                                                  2025-06-05
+Data_Inicio                                                                                                       2025-06-27                                           2025-06-06                                                                                  2025-06-05
+Tipo_Classe                                                                                   Classes de Cotas de Fundos FII                       Classes de Cotas de Fundos FII                                                              Classes de Cotas de Fundos FII
+Denominacao_Social                        VIA PARQUE SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA            FUNDO DE INVESTIMENTO IMOBILIÁRIO PANAMBY  CENTRO TÊXTIL INTERNACIONAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA
+Situacao                                                                                             Em Funcionamento Normal                              Em Funcionamento Normal                                                                     Em Funcionamento Normal
+Data_Inicio_Situacao                                                                                              2025-06-27                                           2025-06-06                                                                                  2025-06-05
+Classificacao                                                                                                            NaN                                                  NaN                                                                                         NaN
+Indicador_Desempenho                                                                                                     NaN                                                  NaN                                                                                         NaN
+Classe_Cotas                                                                                                             NaN                                                  NaN                                                                                         NaN
+Classificacao_Anbima                                                                                                     NaN                                                  NaN                                                                                         NaN
+Tributacao_Longo_Prazo                                                                                                   NaN                                                  NaN                                                                                         NaN
+Entidade_Investimento                                                                                                    NaN                                                  NaN                                                                                         NaN
+Permitido_Aplicacao_CemPorCento_Exterior                                                                                 NaN                                                  NaN                                                                                         NaN
+Classe_ESG                                                                                                                 N                                                    N                                                                                           N
+Forma_Condominio                                                                                                     Fechado                                              Fechado                                                                                     Fechado
+Exclusivo                                                                                                                NaN                                                  NaN                                                                                         NaN
+Publico_Alvo                                                                                                             NaN                                                  NaN                                                                                         NaN
+Patrimonio_Liquido                                                                                              257593668.04                                         -26769534.06                                                                                 95925932.53
+Data_Patrimonio_Liquido                                                                                           2026-10-31                                           2026-10-31                                                                                  2026-10-31
+CNPJ_Auditor                                                                                                  57755217000129                                       13859935000170                                                                              10830108000165
+Auditor                                                                                   KPMG AUDITORES INDEPENDENTES LTDA.  BAKER TILLY BRASIL RJ AUDITORES INDEPENDENTES LTDA.                                                GRANT THORNTON AUDITORES INDEPENDENTES LTDA.
+CNPJ_Custodiante                                                                                              07253654000176                                       45246410000155                                                                                         NaN
+Custodiante                                           HEDGE INVESTMENTS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.                                    BANCO GENIAL S.A.                                                                                         NaN
+CNPJ_Controlador                                                                                                         NaN                                                  NaN                                                                                         NaN
+Controlador                                                                                                              NaN                                                  NaN                                                                                         NaN
+
+======================================================================
+registro_subclasse.csv  |  encoding: latin1
+Linhas: 12,159  |  Colunas: 14
+
+% de valores vazios por coluna:
+ID_Registro_Classe                    0.0
+ID_Subclasse                          0.0
+Codigo_CVM                            1.5
+Data_Constituicao                     0.0
+Data_Inicio                           0.0
+Denominacao_Social                    0.0
+Situacao                              0.0
+Data_Inicio_Situacao                  0.0
+Forma_Condominio                      0.0
+Exclusivo                             0.0
+Publico_Alvo                          4.1
+Previdenciario                        4.6
+Exclusivo_INR                         4.1
+Exclusivo_Previdencia_Complementar    4.6
+
+Valores distintos em ID_Registro_Classe: 4,661
+
+Valores distintos em ID_Subclasse: 12,159
+
+Exemplo de 3 linhas:
+                                                                                                                  0                                                                               1                        2
+ID_Registro_Classe                                                                                               56                                                                              56                       81
+ID_Subclasse                                                                                        CFKON1794851758                                                                 GHCFY1794851302          MZMRC1747322915
+Codigo_CVM                                                                                                   550094                                                                          550051                   251690
+Data_Constituicao                                                                                        2026-11-16                                                                      2026-11-16               2025-05-15
+Data_Inicio                                                                                              2026-11-16                                                                      2026-11-16               2025-05-14
+Denominacao_Social                  SUBCLASSE II DO ITAÚ INSTITUCIONAL RENDA FIXA REFERENCIADO DI FIF RESP LIMITADA  SUBCLASSE I DO ITAÚ INSTITUCIONAL RENDA FIXA REFERENCIADO DI FIF RESP LIMITADA              SUBCLASSE A
+Situacao                                                                                    Em Funcionamento Normal                                                         Em Funcionamento Normal  Em Funcionamento Normal
+Data_Inicio_Situacao                                                                                     2026-11-19                                                                      2026-11-19               2025-05-15
+Forma_Condominio                                                                                             Aberto                                                                          Aberto                   Aberto
+Exclusivo                                                                                                         N                                                                               N                        N
+Publico_Alvo                                                                                          Público Geral                                                                   Público Geral            Público Geral
+Previdenciario                                                                                                    N                                                                               N                        N
+Exclusivo_INR                                                                                                     N                                                                               N                        N
+Exclusivo_Previdencia_Complementar                                                                                N                                                                               N                        N
+

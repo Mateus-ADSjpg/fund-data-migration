@@ -1,1 +1,2 @@
-# Adicione as bibliotecas conforme for usando
+pandas
+requests

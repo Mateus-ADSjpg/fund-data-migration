@@ -1,7 +1,15 @@
 # Decisões do projeto
 
-Registre aqui cada escolha importante: o que decidiu, por quê, e o que descartou.
+Registro das escolhas importantes: o que decidi, por quê, e o que descartei.
 
 | Data | Decisão | Por quê |
 |---|---|---|
-| | | |
+| 11/12/2026 | Usar dados públicos da CVM: informe diário de fundos (jun a out/2026) e cadastro de fundos, classes e subclasses | Dados reais do setor financeiro, com volume grande (cerca de 540 mil linhas por mês) e atualização mensal, o que permite testar carga incremental |
+| 11/12/2026 | Deixar novembro/2026 de fora da primeira carga | Ele vai ser o "mês novo que chegou" para testar a carga incremental |
+| 11/12/2026 | Padronizar o CNPJ só com números antes de qualquer cruzamento | No informe diário o CNPJ vem com pontuação (00.017.024/0001-53) e no cadastro vem só com números. Do jeito que vem, nenhum cruzamento bate |
+| 11/12/2026 | Investigar os IDs duplicados do cadastro antes de definir as chaves | O registro_fundo tem 91.481 linhas, mas só 90.333 IDs distintos, e o registro_classe tem 4 IDs repetidos. Preciso saber se são linhas idênticas ou versões diferentes do mesmo fundo |
+| 11/12/2026 | Definir uma regra para o CNPJ que aparece mais de uma vez no cadastro | Existem 82.539 CNPJs distintos para 91.481 linhas, provavelmente fundos cancelados e registrados de novo |
+| 11/12/2026 | Tratar patrimônio negativo como alerta, e não como erro que trava o pipeline | Uma classe aparece com patrimônio de -26,7 milhões. Pode ser legítimo, então o teste de qualidade avisa e não bloqueia |
+| 11/12/2026 | Ler o informe em UTF-8 e o cadastro em Latin-1 | Os arquivos da CVM vêm com encodings diferentes. Ler errado quebra os acentos |
+| 11/12/2026 | Guardar valores em NUMERIC, e não em FLOAT | A cota tem até 12 casas decimais, e FLOAT acumula erro de arredondamento em somas |
+| 11/12/2026 | Tratar a mudança de nome das colunas na fonte | A CVM renomeou CNPJ_FUNDO para CNPJ_FUNDO_CLASSE e TP_FUNDO para TP_FUNDO_CLASSE em 2026. O pipeline precisa aguentar esse tipo de mudança |
