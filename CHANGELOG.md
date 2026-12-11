@@ -1,4 +1,5 @@
-# Changelog
-
 ## [Unreleased]
 - Estrutura inicial do repositório
+- Download e exploração dos dados da CVM (informe diário jun–out/2026 e cadastro)
+- Sistema legado no PostgreSQL: 4 tabelas e carga via COPY (2.744.562 linhas)
+- Rotinas legadas 01 (resumo diário) e 02 (captação mensal)
