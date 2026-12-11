@@ -1,3 +1,5 @@
+# Changelog
+
 ## [Unreleased]
 - Estrutura inicial do repositório
 - Download e exploração dos dados da CVM (informe diário jun–out/2026 e cadastro)
